@@ -41,7 +41,7 @@ The port just sets up a contract on what should be accessible from the outside o
 In this project, the modules folder is the "hexagon". All the logic that is not strictly tied to the client should be moved inside here. 
 Do not make any direct calls to a usecase. Everything should flow through the adapter.
 
-An example of something that would be client specific is Tanstack Query. An example of something that wouldn't be client specific is Zod validation.
+An example of something that would be client specific is Tanstack Query. An example of something that wouldn't be client specific is data transformations. An example of something that is not client specific is handling data fetched from the backend.
 
 TODO:
 
